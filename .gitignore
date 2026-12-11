@@ -1,0 +1,13 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+gifs/pat_top_zslice_simple_tumor - Copy.png
+gifs/pat_top_zslice_tumor.gif
